@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**CORB3C/CORB3C** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# CORB3C
 
-Here are some ideas to get you started:
+Estudiante de ciberseguridad con base en redes, Linux y sistemas.
+Documentando mi progreso hacia un rol en Blue Team / SOC.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🔧 Áreas de trabajo
+- Análisis de redes y tráfico
+- Sistemas Linux
+- Criptografía aplicada
+- Análisis de vulnerabilidades
+
+## 📚 Plataformas
+- TryHackMe (CORB3C)
+- HackTheBox (próximamente)
+
+## 🔗 TryHackMe
+[Ver perfil → CORB3C](https://tryhackme.com/p/CORB3C)
+
+## 📁 Repositorios
+- `writeups/` — Resolución de rooms y CTFs
+- `cheatsheets/` — Referencias técnicas de herramientas
 -->
